@@ -69,6 +69,7 @@ In this test split, Logistic Regression has the highest accuracy, recall, and F1
 7. Plotting model accuracies in a bar chart
 8. Visualizing the three test-set confusion matrices as side-by-side heatmaps
 9. Plotting the three ROC curves with AUC values
+10. Summarizing results, limitations, and next steps
 
 ### Accuracy comparison chart
 
@@ -88,7 +89,7 @@ Step 11c overlays the three models' ROC curves and saves the plot to [`images/ro
 
 ![ROC curves](images/roc_curves.png)
 
-The notebook currently does **not** contain a consolidated model-comparison table or a final written conclusion. The results above combine the saved notebook outputs, and the Gaussian Naive Bayes confusion matrix was reproduced from the checked-in data and the notebook's split/model settings.
+Step 12 includes a consolidated results table and a final discussion of the model comparison, limitations, and possible improvements. The results above combine the saved notebook outputs, and the Gaussian Naive Bayes confusion matrix was reproduced from the checked-in data and the notebook's split/model settings.
 
 ## Run the project
 
@@ -128,7 +129,6 @@ Open `ML_Model_Comparison.ipynb` and run the cells in order. Keep `data.csv` in 
 
 ## Possible extensions
 
-- Add a consolidated comparison table.
 - Explore decision-threshold tuning with attention to malignant-class recall.
 - Compare K values for KNN.
 - Use cross-validation and hyperparameter search for more robust estimates.
