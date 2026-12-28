@@ -2,7 +2,7 @@
 
 A beginner-friendly classification project comparing Logistic Regression, K-Nearest Neighbors (KNN), and Gaussian Naive Bayes on the Breast Cancer Wisconsin Diagnostic dataset.
 
-**Project type:** Learning / academic project (B.Tech CSE — AI & ML)
+**Project type:** Learning project (B.Tech CSE - AI & ML)
 
 ## Objective
 
@@ -11,6 +11,10 @@ Compare three classifiers using the same dataset, stratified train/test split, p
 1. Logistic Regression
 2. K-Nearest Neighbors (`k = 5`)
 3. Gaussian Naive Bayes
+
+### Key takeaway
+
+- Logistic Regression outperformed KNN and Gaussian Naive Bayes on every metric on this dataset because the classes are close to linearly separable.
 
 ## Dataset
 
@@ -89,7 +93,7 @@ Step 11c overlays the three models' ROC curves and saves the plot to [`images/ro
 
 ![ROC curves](images/roc_curves.png)
 
-Step 12 includes a consolidated results table and a final discussion of the model comparison, limitations, and possible improvements. The results above combine the saved notebook outputs, and the Gaussian Naive Bayes confusion matrix was reproduced from the checked-in data and the notebook's split/model settings.
+Step 12 includes a consolidated results table and a final discussion of the model comparison, limitations, and possible improvements. All results were produced using the same stratified 80/20 split and saved inside the notebook.
 
 ## Run the project
 
@@ -103,10 +107,10 @@ Step 12 includes a consolidated results table and a final discussion of the mode
 - Seaborn
 - scikit-learn
 
-Install the libraries with:
+Install the libraries from `requirements.txt`:
 
 ```bash
-python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+python -m pip install -r requirements.txt
 ```
 
 ### Steps
@@ -136,5 +140,6 @@ Open `ML_Model_Comparison.ipynb` and run the cells in order. Keep `data.csv` in 
 
 ## Author
 
-**<Your Name>**  
-B.Tech CSE (AI & ML)
+**Pranjal Dwivedi**<br>
+B.Tech CSE (AI & ML) · Bhopal, India<br>
+[GitHub](https://github.com/lalli444) · [LinkedIn](https://www.linkedin.com/in/pranjal-dwivedi-a63b60378) · [LeetCode](https://leetcode.com/u/Pranjaldwivedi11/)
