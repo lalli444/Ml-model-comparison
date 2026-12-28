@@ -66,8 +66,15 @@ In this test split, Logistic Regression has the highest accuracy, recall, and F1
 4. Creating a stratified train/test split
 5. Fitting Logistic Regression, KNN, and Gaussian Naive Bayes pipelines
 6. Reporting accuracy, precision, recall, F1-score, ROC-AUC, and confusion matrices where printed
+7. Plotting model accuracies in a bar chart
 
-The notebook currently does **not** contain a consolidated model-comparison table, chart/heatmap/ROC-curve visualizations, or a final written conclusion. The results above combine the saved notebook outputs, and the Gaussian Naive Bayes confusion matrix was reproduced from the checked-in data and the notebook's split/model settings.
+### Accuracy comparison chart
+
+The notebook creates this chart in Step 11a and saves it to [`images/accuracy_comparison.png`](images/accuracy_comparison.png).
+
+![Accuracy comparison](images/accuracy_comparison.png)
+
+The notebook currently does **not** contain a consolidated model-comparison table, confusion-matrix heatmaps, ROC curves, or a final written conclusion. The results above combine the saved notebook outputs, and the Gaussian Naive Bayes confusion matrix was reproduced from the checked-in data and the notebook's split/model settings.
 
 ## Run the project
 
@@ -107,7 +114,7 @@ Open `ML_Model_Comparison.ipynb` and run the cells in order. Keep `data.csv` in 
 
 ## Possible extensions
 
-- Add a consolidated comparison table and visualizations.
+- Add a consolidated comparison table, confusion-matrix heatmaps, and ROC curves.
 - Explore decision-threshold tuning with attention to malignant-class recall.
 - Compare K values for KNN.
 - Use cross-validation and hyperparameter search for more robust estimates.
